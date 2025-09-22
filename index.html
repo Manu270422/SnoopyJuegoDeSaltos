@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>¡Feliz Cumpleaños, Mi Cachetonsita hermosa! 💛</title>
+
+  <!-- Enlace al CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="stage" id="stage">
+      <!-- Canvas del juego: se dibuja en resolución fija (1200x700)
+           y el CSS lo escala responsivamente para pantallas pequeñas/grandes -->
+      <canvas id="game" width="1200" height="700" aria-label="Juego de cumpleaños"></canvas>
+
+      < !-- Controles -->
+      <div class="controls" id="controls">
+        <button class="btn" id="playMusicBtn">Reproducir música</button>
+        <button class="btn" id="muteBtn">Silenciar</button>
+        <button class="btn" id="fsBtn">Pantalla completa</button>
+      </div>
+
+      <div class="hint">Presiona <strong>ESPACIO</strong> o toca la pantalla para saltar</div>
+      <div class="attribution">Assets: coloca tus imágenes y musica.mp3 en la misma carpeta</div>
+    </div>
+  </div>
+
+  <!-- Archivo JavaScript -->
+  <script src="game.js"></script>
+</body>
+</html>
